@@ -1,0 +1,15 @@
+{
+  "name": "마인헌터 · Mine Hunter",
+  "short_name": "마인헌터",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#080f36",
+  "background_color": "#080f36",
+  "icons": [
+    {"src":"assets/icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"assets/icon-512.png","type":"image/png","sizes":"512x512"}
+  ]
+}
